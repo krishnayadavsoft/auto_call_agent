@@ -55,6 +55,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             } else if (state == TelephonyManager.CALL_STATE_IDLE && inCall) {
                 inCall = false
                 handler.removeCallbacks(speech)
+                if (ttsReady) tts.stop()
                 val duration = (System.currentTimeMillis() - offHookAt) / 1000
                 if (running) {
                     if (duration < 25 && retries < 1) {
