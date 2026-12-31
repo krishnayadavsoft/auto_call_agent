@@ -1,0 +1,10 @@
+{
+  "name": "auto-call-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consent-based sequential outbound call dashboard",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"express": "^4.21.2", "express-session": "^1.18.1", "twilio": "^5.4.0"}
+}
