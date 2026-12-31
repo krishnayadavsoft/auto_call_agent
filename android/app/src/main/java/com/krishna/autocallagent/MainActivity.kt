@@ -88,7 +88,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         val root = LinearLayout(this).apply { orientation = 1; setPadding(26, 24, 26, 24); setBackgroundColor(0xFFF5F7FB.toInt()) }
         val scroll = ScrollView(this)
         val body = LinearLayout(this).apply { orientation = 1 }
-        body.addView(TextView(this).apply { text = "Auto Call Agent"; textSize = 27f; setTextColor(0xFF172554.toInt()) })
+        body.addView(TextView(this).apply { text = "Auto Call Agent App"; textSize = 27f; setTextColor(0xFF172554.toInt()) })
         body.addView(TextView(this).apply { text = "आपकी SIM • TTS • 10 सेकंड का अंतर"; textSize = 14f; setPadding(0, 6, 0, 18) })
         body.addView(TextView(this).apply { text = "नंबर (+91...); हर लाइन में एक नंबर" })
         numbers = EditText(this).apply { hint = "+919876543210\n+919812345678"; minLines = 5; gravity = Gravity.TOP }
